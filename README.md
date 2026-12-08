@@ -135,9 +135,10 @@ Aider is (c) Paul Gauthier, Apache 2.0. These patch files follow the same licens
 
 ## Preuve du concept
 
-![Dialogue Aider 0.12 / Mistral sur Windows 7](poc-mistral-crud.png)
+![Dialogue Aider 0.12 / Mistral sur Windows 7](poc-mistral-crud2.png)
 
 *Preuve du concept: dialogue en direct avec Mistral réalisant du CRUD sur des fichiers locaux (Aider 0.12, Windows 7 64 bits, Python 3.8).*
+
 
 Patch testé pour faire tourner **Aider v0.12.0** avec l'**API Mistral** sur **Windows 7 64 bits**, pour les utilisateurs bloqués sur **Python 3.8** (le dernier installable sur Win7) et **openai 0.27.6**.
 
