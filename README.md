@@ -140,12 +140,13 @@ Aider is (c) Paul Gauthier, Apache 2.0. These patch files follow the same licens
 *Preuve du concept: dialogue en direct avec Mistral réalisant du CRUD sur des fichiers locaux (Aider 0.12, Windows 7 64 bits, Python 3.8).*
 
 
+
 Patch testé pour faire tourner **Aider v0.12.0** avec l'**API Mistral** sur **Windows 7 64 bits**, pour les utilisateurs bloqués sur **Python 3.8** (le dernier installable sur Win7) et **openai 0.27.6**.
 
-Les versions modernes d'Aider exigent Python 3.9+ et supportent déjà Mistral via LiteLLM. Ce depot s'adresse aux «orphelins de Windows 7»: si vous ne pouvez pas quitter Win7, c'est la derniere combinaison fonctionnelle, patchee pour parler a Mistral.
+Les versions modernes d'Aider exigent Python 3.9+ et supportent déjà Mistral via LiteLLM. Ce dépôt s'adresse aux «orphelins de Windows 7»: si vous ne pouvez pas quitter Win7, c'est la dernière combinaison fonctionnelle, patchée pour parler à Mistral.ai.
 
-**Ce que le patch corrige**: (1) `models.py` declare le modele Mistral (Aider ne retombe plus sur GPT-3.5); (2) `commands.py` corrige une incompatibilite de l'ancienne gestion du tokenizer; (3) `coders/base_coder.py` corrige le plantage du streaming `TypeError: sequence item 0: expected str instance, OpenAIObject found` (Mistral envoie `delta.content` sous forme de **liste d'objets**; Aider 0.12 attend une chaine; le patch aplatit les listes en texte).
+**Ce que le patch corrige**: (1) `models.py` déclare le modèle Mistral (Aider ne retombe plus sur GPT-3.5); (2) `commands.py` corrige une incompatibilité de l'ancienne gestion du tokenizer; (3) `coders/base_coder.py` corrige le plantage du streaming `TypeError: sequence item 0: expected str instance, OpenAIObject found` (Mistral envoie `delta.content` sous forme de **liste d'objets**; Aider 0.12 attend une chaîne; le patch aplatit les listes en texte).
 
 **Installation**: suivre les etapes 1 a 5 ci-dessus (Python 3.8.10 -> `pip install aider-chat==0.12.0` -> variables `MISTRAL_API_KEY`/`OPENAI_API_KEY`/`OPENAI_API_BASE=https://api.mistral.ai/v1` -> `install-aider-mistral.bat` -> test avec `aider --model mistral-large-latest --no-git`).
 
-**Rappel important**: Aider 0.12 **reecrit les fichiers en entier**. Commitez toujours dans votre gestionnaire de versions (SVN/Git) **avant** chaque session et reliez le diff avant de committer.
+**Rappel important**: le programme "Aider 0.12" **réécrit les fichiers en entier**. Commitez toujours dans votre gestionnaire de versions (SVN/Git) **avant** chaque session de travail avec Mistral (pour pouvoir faire une réversion de code SVN/Git si la relecture du diff constaté par SVN/Git des codes sources modifiés via le CRUD de la suite logicielle Aider sous DOS + Mistral est une diff avérée illogique à commettre dans le serveur/système de gestion de versions SVN/Git que vous utilisez.
