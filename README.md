@@ -6,8 +6,11 @@ Modern Aider versions require Python 3.9+ and already support Mistral via LiteLL
 
 ---
 
-Aider 0.12 chatting with Mistral on Windows 7
-Proof of concept: live chat with Mistral performing local CRUD on files (Aider 0.12, Windows 7 64-bit, Python 3.8).
+## Proof of concept
+
+![Aider 0.12 chatting with Mistral on Windows 7](poc-mistral-crud.pn.png)
+
+*Proof of concept: live chat with Mistral performing local CRUD on files (Aider 0.12, Windows 7 64-bit, Python 3.8).*
 
 ---
 
@@ -130,7 +133,11 @@ Aider is (c) Paul Gauthier, Apache 2.0. These patch files follow the same licens
 
 # Version française
 
-Preuve du concept : dialogue en direct avec Mistral réalisant du CRUD sur des fichiers locaux (Aider 0.12, Windows 7 64 bits, Python 3.8).
+## Preuve du concept
+
+![Dialogue Aider 0.12 / Mistral sur Windows 7](poc-mistral-crud.pn.png)
+
+*Preuve du concept: dialogue en direct avec Mistral réalisant du CRUD sur des fichiers locaux (Aider 0.12, Windows 7 64 bits, Python 3.8).*
 
 Patch testé pour faire tourner **Aider v0.12.0** avec l'**API Mistral** sur **Windows 7 64 bits**, pour les utilisateurs bloqués sur **Python 3.8** (le dernier installable sur Win7) et **openai 0.27.6**.
 
