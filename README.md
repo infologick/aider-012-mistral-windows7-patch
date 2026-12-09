@@ -6,7 +6,7 @@ Modern Aider versions require Python 3.9+ and already support Mistral via LiteLL
 
 ---
 
-## Proof of concept
+## Illustration
 
 ![Aider 0.12 chatting with Mistral on Windows 7](poc-mistral-crud.png)
 
@@ -133,7 +133,7 @@ Aider is (c) Paul Gauthier, Apache 2.0. These patch files follow the same licens
 
 # Version française
 
-## Preuve du concept
+## Illustration
 
 ![Dialogue Aider 0.12 / Mistral sur Windows 7](poc-mistral-crud2.png)
 
